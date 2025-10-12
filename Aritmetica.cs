@@ -11,11 +11,19 @@ namespace Calculos
     /// </summary>
     internal class Aritmetica
     {
+        /// <summary>
+        /// Operação soma.
+        /// </summary>
+        /// <returns>Retorna a soma de dois inteiros.</returns>
         public int Somar(int x, int y)
         {
             return x + y;
         }
 
+        /// <summary>
+        /// Operação subtrair.
+        /// </summary>
+        /// <returns>Retorna a diferença entre dois inteiros.</returns>
         public int Subtrair(int x, int y)
         {
             return x - y;
