@@ -29,5 +29,13 @@ namespace Calculos
             return x - y;
         }
         
+        /// <summary>
+        /// Operação de multiplicação
+        /// </summary>
+        /// <returns>Retorna o produto de dois inteiros</returns>
+        public static int Multiplicar(int x, int y)
+        {
+            return x * y;
+        }
     }
 }
